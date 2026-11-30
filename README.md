@@ -162,6 +162,14 @@ The game keeps a PS2 copy of every profile, updated each time it saves: `ux0:dat
 - **Real PS2:** copy the `.psu` to a USB stick and paste it onto the memory card with uLaunchELF (it imports `.psu` files).
 - **PCSX2:** import it into the `.ps2` memory card file with myMC or myMC+.
 
+### Editing your save (third-party tool)
+
+[nfsmw-vita-save-editor](https://github.com/7misfortunes/nfsmw-vita-save-editor) by 7misfortunes edits the port's profiles: cash, career progress, bounty, Junkman tokens, car performance, and adding or replacing cars in the garage. It is not part of this project, so I can't vouch for future versions.
+
+- Back up `ux0:data/nfsmw/save/` before you edit anything.
+- The experimental cars (cutscene, traffic and police vehicles, hidden variants) are not meant to be driven in the career and may crash the game or break the profile.
+- If you report a bug, please say whether the save was edited.
+
 ## What the script does, step by step
 
 - Checks that the disc is *Need for Speed: Most Wanted* Black Edition (SLUS-21351). Any other disc is refused.
