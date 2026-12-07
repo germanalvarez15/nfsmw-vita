@@ -6,10 +6,6 @@ An unofficial port of *Need for Speed: Most Wanted* (PS2, Black Edition, SLUS-21
 
 > **This project does not include any game data.** You need your own legal copy of the game. The steps below read your disc and prepare the files for the Vita.
 
-## Status
-
-The current state of the port, with what is done and what is still missing, is kept up to date in this [status spreadsheet](https://docs.google.com/spreadsheets/d/1DiEtuSCBstFA1Gxpx7jiJBnwpX0CoKc_1XDqv4upIiQ/edit?usp=sharing).
-
 ## Reporting issues
 
 Found a bug or a crash? Please open an issue in the [Issues](../../issues) tab of this repository. Include:
