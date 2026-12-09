@@ -138,6 +138,26 @@ Main menu > **Multiplayer** supports two players in circuit and sprint races acr
     - **With two DualShocks**, ds34vita alone is enough.
     - **DS4Vita and DS3Vita can't be used for player 2:** they feed the controller into the Vita's own buttons.
 
+## Trophies
+
+The game has 45 trophies of its own, listed in **Options > Trophies**. They work on every Vita, with no plugin, and each profile keeps its own.
+
+### System trophies (optional)
+
+With the **NoTrpDrm** plugin by Rinnegatamante, the same trophies also unlock in the Vita's **Trophies** app, with the system's notice. The plugin only runs on firmware 3.60, 3.65, 3.67 and 3.68.
+
+1. Download `NoTrpDrm.suprx` (v.1.1 or newer) from the plugin's [Releases](https://github.com/Rinnegatamante/NoTrpDrm/releases) page and copy it to `ux0:tai/`.
+2. Open your taiHEN `config.txt` (`ux0:tai/config.txt` if you have one, otherwise `ur0:tai/config.txt`) and add the plugin under the `*main` section. If the file has no `*main` line, add both lines:
+
+   ```
+   *main
+   ux0:tai/NoTrpDrm.suprx
+   ```
+
+3. Reboot the Vita and start the game.
+
+The trophies your profile already has unlock when it loads, and the platinum unlocks by itself when you have all the others. These trophies stay on the Vita: they are not synced with PSN. Without the plugin, the game works as before, with only its own trophies.
+
 ## Using your PS2 save
 
 You can continue a career from the PS2 game. Only saves from the **Black Edition (NTSC-U, SLUS-21351)** work, the same version the port needs; saves from the original release, the Greatest Hits, PAL or other consoles are refused.
@@ -185,6 +205,15 @@ The game keeps a PS2 copy of every profile, updated each time it saves: `ux0:dat
 ## Legal notice
 
 This project is not affiliated with or endorsed by Electronic Arts. *Need for Speed* and *Most Wanted* are trademarks of their respective owners. This project does not distribute game data: you need your own legal copy to use it.
+
+## Third-party libraries and licenses
+
+The game links several open-source libraries into `eboot.bin`: vitaGL and vitaShaRK (LGPL 3.0), SceShaccCgExt, mpg123 and the VitaSDK pthread library (LGPL 2.1), libogg, libvorbis and libFLAC (BSD) and math-neon (MIT), among others. Their licenses and exact versions are in [port/licenses](port/licenses), and in the VPK in `ux0:app/NFSMWVITA/licenses/`.
+
+The LGPL lets you replace those libraries with your own versions. For that, each release has two more files on the [Releases](../../releases) page:
+
+- `nfsmw-vita-<version>-relink.zip`: the game's object files and the exact link command, to rebuild `eboot.bin` with your own build of an LGPL library.
+- `nfsmw-vita-<version>-lgpl-sources.zip`: the source code of the LGPL libraries at the versions used in the release.
 
 ## Credits
 
