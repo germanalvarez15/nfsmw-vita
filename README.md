@@ -94,6 +94,7 @@ Open **Options > Video** from the main menu or the pause menu. Settings are spli
 | Level of Detail | Normal, High | Normal | Keeps detailed car and scenery models visible from further away. |
 | Car Reflections | Off, Static, Dynamic, Dynamic HQ | Static | Reflection map mode on cars; Dynamic HQ doubles dynamic resolution. |
 | Car Paint | Shader, Classic | Shader | Dual-lobe metallic + clearcoat shader shading or classic PS2 approximation. |
+| Car Interior | On, Off | Off | Shows the seats and dashboard of your own car while driving. The PS2 game only has them in the menus and draws a black interior on the road, so the windows look dark. Applies the next time the car loads (leaving the safe house or starting a race). |
 | Car Shadows | On, Off | On | Projected shadows underneath cars. |
 | Skid Marks | On, Off | On | Tire skid marks on the road. |
 | MW Color Filter | On, Off | On | The yellow *Most Wanted* look of the PS2 game. Applies at once. |
